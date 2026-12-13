@@ -1,6 +1,6 @@
 baseURL = "https://example.org/"
 locale = "en-us"
-title = "My Blog"
+title = "Xueyun Tian"
 theme = "anubis2"
 
 [pagination]
