@@ -20,6 +20,16 @@ unsafe = true # Render raw HTML such as figures in Markdown.
     dir = ':cacheDir/images'
 
 [[menu.main]]
-name = "About"
+name = "Home"
 url = "/"
 weight = 1
+
+[[menu.main]]
+name = "Posts"
+url = "/posts/"
+weight = 2
+
+[[menu.main]]
+name = "About" 
+url = "/about/"
+weight = 3
