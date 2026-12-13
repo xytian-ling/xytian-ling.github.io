@@ -1,4 +1,4 @@
-baseURL = "https://example.org/"
+baseURL = "https://xytian-ling.github.io/"
 locale = "en-us"
 title = "Xueyun Tian"
 theme = "anubis2"
@@ -18,3 +18,13 @@ unsafe = true # Render raw HTML such as figures in Markdown.
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+[[menu.main]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[menu.main]]
+name = "Archive"
+url = "/posts/"
+weight = 2
