@@ -1,6 +1,6 @@
 ---
-title = "About" 
-draft = false
+title: "About" 
+draft: false
 ---
 
 ## More about me 
