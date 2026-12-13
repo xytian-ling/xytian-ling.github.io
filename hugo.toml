@@ -7,7 +7,7 @@ theme = "anubis2"
 pagerSize = 5
 
 [params.author]
-name = "Your Name"
+name = "Xueyun Tian"
 
 [params.anubis2]
 colortheme = "auto"
@@ -20,11 +20,6 @@ unsafe = true # Render raw HTML such as figures in Markdown.
     dir = ':cacheDir/images'
 
 [[menu.main]]
-name = "Home"
+name = "About"
 url = "/"
 weight = 1
-
-[[menu.main]]
-name = "Archive"
-url = "/posts/"
-weight = 2
