@@ -14,3 +14,7 @@ colortheme = "auto"
 
 [markup.goldmark.renderer]
 unsafe = true # Render raw HTML such as figures in Markdown.
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
