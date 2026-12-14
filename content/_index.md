@@ -5,20 +5,22 @@ Hi! My name is Xueyun \[ɕyɛ21 yn35\]. I'm a first-year PhD student in the [Dep
 
 **Contact me at:** xut009 at ucsd dot edu
 
+ <br>
+ 
 Education
 --
 **PhD** Linguistics, University of California, San Diego, 2026-  
-Supervisor: [Prof. Sharon Rose](https://sites.google.com/ucsd.edu/rose/)
+Supervisor: Prof. [Sharon Rose](https://sites.google.com/ucsd.edu/rose/)
 
 **MPhil** Theoretical & Applied Linguistics, University of Cambridge, 2024 - 2025  
 *Pass with Distinction*  
 Thesis: The Influence of Musicality on L2 Rhythm Imitation: A Perception and Production Study  
-Supervisor: [Prof. Brechtje Post](https://www.phonetics.mmll.cam.ac.uk/staff/professor-brechtje-post)
+Supervisor: Prof. [Brechtje Post](https://www.phonetics.mmll.cam.ac.uk/staff/professor-brechtje-post)
 
 **Undergraduate Exchange** PPLS, University of Edinburgh, 2023
 
 **B.A.** Chinese, Peking University, 2020 - 2024  
-I worked primarily with [Prof. You-Jing Lin](https://chinese.pku.edu.cn/szdw/zzjs/789f1f0713ab4253861eeeefa1905f4f.htm), who supervised my thesis, and [Prof. Zihe Li](https://chinese.pku.edu.cn/szdw/zzjs/0d375e7661e645aaa8b0dfbcbd312077.htm), who supervised my fieldwork on Naxi, a Sino-Tibetan language spoken in Yunnan province.
+I worked primarily with Prof. [You-Jing Lin](https://chinese.pku.edu.cn/szdw/zzjs/789f1f0713ab4253861eeeefa1905f4f.htm), who supervised my thesis, and Prof. [Zihe Li](https://chinese.pku.edu.cn/szdw/zzjs/0d375e7661e645aaa8b0dfbcbd312077.htm), who supervised my fieldwork on Naxi, a Sino-Tibetan language spoken in Yunnan province.
 
 Presentations
 --
