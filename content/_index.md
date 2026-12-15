@@ -2,7 +2,7 @@
 title: "Home" 
 ---
 
- <img width="210" align="right" alt="1_201_a" src="https://github.com/user-attachments/assets/92164e17-26bb-42a7-9e72-0805999367a8" />
+ <img width="220" align="right" hspace="20" alt="1_201_a" src="https://github.com/user-attachments/assets/92164e17-26bb-42a7-9e72-0805999367a8" />
 
 Hi! My name is Xueyun \[ɕyɛ21 yn35\]. I'm a first-year PhD student in the [Department of Linguistics](https://linguistics.ucsd.edu/) at UC San Diego. My main research interests are language prosody and its interface with music, with a special focus on rhythm.
 
@@ -41,6 +41,8 @@ Luo, X., & **Tian, X.** (2025). Review of Mathias Scharinger and Richard Wiese: 
 
 Teaching & Service
 --
+<img width="220" align="right" hspace="20" alt="104635FF-149A-4216-9F64-069D41EDEE48_1_102_o" src="https://github.com/user-attachments/assets/ebdc46ba-07b1-4d15-9bb8-656256c36d67" />
+
 **As Teaching Assistant at UCSD**
 
 LIGN 008: Languages & Cultures of America (Fall 2026, Instructor: Claudia Duarte-Borquez)
