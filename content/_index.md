@@ -38,3 +38,15 @@ Publications
 **Tian, X.** (2025). The Role of Information Structure on Prenuclear Accents: A cross-linguistic perspective. *Cambridge Occasional Papers in Linguistics (COPiL), 17*, 94-108.
 
 Luo, X., & **Tian, X.** (2025). Review of Mathias Scharinger and Richard Wiese: How language speaks to music: prosody from a cross-domain perspective. *Phonetica, 82*(3), 235-239. https://doi.org/10.1515/phon-2025-0017
+
+Teaching & Service
+--
+**As Teaching Assistant at UCSD**
+
+LIGN 008: Languages & Cultures of America (Fall 2026, Instructor: Claudia Duarte-Borquez)
+
+**Other Services**
+
+UK Linguistics Olympiad Grader (Cambridge University Linguistics Society, Lent 2025)
+
+
