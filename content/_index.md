@@ -1,6 +1,9 @@
 ---
 title: "Home" 
 ---
+
+ <img width="230" align="right" alt="1_201_a" src="https://github.com/user-attachments/assets/92164e17-26bb-42a7-9e72-0805999367a8" />
+ 
 Hi! My name is Xueyun \[ɕyɛ21 yn35\]. I'm a first-year PhD student in the [Department of Linguistics](https://linguistics.ucsd.edu/) at UC San Diego. My main research interests are language prosody and its interface with music, with a special focus on rhythm.
 
 **Contact me at:** xut009 at ucsd dot edu
